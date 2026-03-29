@@ -1,0 +1,40 @@
+const express = require('express');
+const router = express.Router();
+
+const authRoutes = require('../modules/auth/auth.routes');
+const categoryRoutes = require('../modules/category/category.routes');
+const brandRoutes = require('../modules/brand/brand.routes');
+const attributeRoutes = require('../modules/attribute/attribute.routes');
+const productRoutes = require('../modules/product/product.routes');
+const cartRoutes = require('../modules/cart/cart.routes');
+const couponRoutes = require('../modules/coupon/coupon.routes');
+const campaignRoutes = require('../modules/campaign/campaign.routes');
+const orderRoutes = require('../modules/order/order.routes');
+const supplierRoutes = require('../modules/supplier/supplier.routes');
+const inventoryRoutes = require('../modules/inventory/inventory.routes');
+const reportRoutes = require('../modules/report/report.routes');
+const sliderRoutes = require('../modules/slider/slider.routes');
+const pageRoutes = require('../modules/page/page.routes');
+const contactRoutes = require('../modules/contact/contact.routes');
+const settingRoutes = require('../modules/setting/setting.routes');
+const publicRoutes = require('../modules/public/public.routes');
+
+router.use('/pub', publicRoutes);
+router.use('/auth', authRoutes);
+router.use('/categories', categoryRoutes);
+router.use('/brands', brandRoutes);
+router.use('/attributes', attributeRoutes);
+router.use('/products', productRoutes);
+router.use('/cart', cartRoutes);
+router.use('/coupons', couponRoutes);
+router.use('/campaigns', campaignRoutes);
+router.use('/orders', orderRoutes);
+router.use('/suppliers', supplierRoutes);
+router.use('/inventory', inventoryRoutes);
+router.use('/reports', reportRoutes);
+router.use('/sliders', sliderRoutes);
+router.use('/pages', pageRoutes);
+router.use('/contact', contactRoutes);
+router.use('/settings', settingRoutes);
+
+module.exports = router;

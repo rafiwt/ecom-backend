@@ -1,0 +1,17 @@
+.app-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.main-wrapper {
+    flex: 1;
+    margin-left: var(--sidebar-width);
+    display: flex;
+    flex-direction: column;
+}
+
+.content-area {
+    padding: 2rem;
+    margin-top: var(--header-height);
+    flex: 1;
+}

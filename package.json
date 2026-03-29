@@ -1,0 +1,17 @@
+{
+  "name": "ecom-node",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "start": "npm start --workspace=api",
+    "dev:api": "npm run dev --workspace=api",
+    "dev:admin": "npm run dev --workspace=admin",
+    "dev": "npm run dev:api & npm run dev:admin"
+  },
+  "overrides": {
+    "vite": "^4.5.5"
+  }
+}
