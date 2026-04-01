@@ -5,8 +5,8 @@ const morgan = require('morgan');
 const rateLimit = require('express-rate-limit');
 const cookieParser = require('cookie-parser');
 const path = require('path');
-const db = require('./database/models'); // Import database models
 require('dotenv').config();
+const db = require('./database/models'); // Import database models
 
 const app = express();
 
